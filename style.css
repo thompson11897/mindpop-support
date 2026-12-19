@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+body{margin:0;color:#f8f7ff;font:1.08rem/1.6 ui-rounded,"SF Pro Rounded",system-ui,sans-serif;background:radial-gradient(ellipse at 80% 0%,#34215e 0,transparent 42rem),#101025}
+main,nav,footer{width:min(92%,46rem);margin:auto}
+nav,footer{display:flex;gap:1.1rem;align-items:center;padding:1.6rem 0;flex-wrap:wrap}
+nav a:first-child{color:#ffdc60;font-weight:850;font-size:1.35rem;margin-right:auto;text-decoration:none}
+a{color:#c9b4ff;text-underline-offset:.2em;overflow-wrap:anywhere}
+a:hover,a:focus{color:#ffdc60}
+header{display:flex;align-items:center;gap:5%;margin:2rem 0}
+img{width:23%;border-radius:24%;height:auto}
+h1,h2{line-height:1.15;letter-spacing:-.025em}
+h1{font-size:clamp(2rem,6vw,3.45rem);margin:0}
+h2{font-size:1.36rem;margin:0;color:#fff}
+p{color:#dad8ee;margin:.6rem 0 0}
+section{border-top:1px solid #45425d;padding:1.45rem 0}
+footer{border-top:1px solid #45425d;color:#c8c6df;font-size:.95rem}
+@media(max-width:425px){nav{gap:.7rem}nav a:first-child{font-size:1.15rem}body{font-size:1rem}}
